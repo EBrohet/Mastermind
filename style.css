@@ -1,0 +1,73 @@
+main {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container {
+    margin: 40px;
+    display: flex;
+    gap: 20px;
+}
+
+.color-slot{
+    width: 20px;
+    height: 20px;
+    border: 1px solid black;
+    border-radius: 50%;
+    margin: 5px;
+}
+
+.colors{
+    width: 90px;
+    height: max-content;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.grid {
+    display: flex;
+    flex-wrap: wrap;
+    width: 126px;
+}
+
+.row {
+    display: flex;
+}
+
+.slot, .solution-slot {
+    width: 30px;
+    height: 30px;
+    border: 1px solid black;
+}
+
+.check {
+    width: 90px;
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.check-row {
+    display: flex;
+}
+
+.check-slot {
+    width: 10px;
+    height: 10px;
+    margin-right: 5px;
+    border: 1px solid black;
+    border-radius: 50%;
+    background-color: grey;
+}
+
+.solution {
+    display: flex;
+    margin-bottom: 10px;
+}
+
+.hide {
+    display: none;
+}
